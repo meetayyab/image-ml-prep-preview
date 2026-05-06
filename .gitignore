@@ -1,0 +1,60 @@
+# --- Virtual environments (never commit; recreate with `python -m venv`) ---
+.venv/
+venv/
+env/
+.env/
+
+# --- Python bytecode & packaging ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Generated previews (from the script) ---
+output/
+lab_results/
+
+# --- Matplotlib local config/cache (optional tuning, machine-specific) ---
+.mplconfig/
+matplotlibrc.local
+
+# --- Test / coverage ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# --- Editors & OS ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Optional: uncomment if you do not want images in the repo ---
+# sample.jpg
